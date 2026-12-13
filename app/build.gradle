@@ -5,14 +5,14 @@ plugins {
 
 android {
     namespace 'com.kbyai.idcardrecognition'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.kbyai.idcardrecognition"
         minSdk 24
-        targetSdk 35
-        versionCode 10
-        versionName "1.9"
+        targetSdk 36
+        versionCode 14
+        versionName "2.1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
