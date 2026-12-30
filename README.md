@@ -1,61 +1,65 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# ID Card Recognition SDK for Android (ID Document OCR)
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates ID document recognition on Android using the KBY-AI ID Card Recognition SDK. It scans and reads ID cards, passports, and driver's licenses with OCR, and supports MRZ and barcode data for eKYC and digital onboarding.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/spaces/kby-ai/IDCardRecognition)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com/help/product/id-card-sdk)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/r/kbyai/idcard-recognition)
+## Resources
 
-# IDCardRecognition-Android
-## Overview
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com/help/product/id-card-sdk)
+- **Docker Hub:** [kbyai/idcard-recognition](https://hub.docker.com/r/kbyai/idcard-recognition)
+- **Hugging Face:** [KBY-AI demo on Hugging Face](https://huggingface.co/spaces/kby-ai/IDCardRecognition)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-This repository demonstrates `ID document recognition`, `ID card recognition`, `ID card scanner and reader` `ID document scanner and reader`, `ID Card OCR`, `passport reader` and `passport recognition` technology developed by `KBY-AI`.
+## NIST FRTE Evaluation
 
-> In this repository, we integrated `KBY-AI`'s `ID document OCR` solution into `Android` native platform.</br>
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
+
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
 ## Try the APK
 
 ### Google Play
 
 <a href="https://play.google.com/store/apps/details?id=com.kbyai.idcardrecognition" target="_blank">
-  <img alt="" src="https://user-images.githubusercontent.com/125717930/230804673-17c99e7d-6a21-4a64-8b9e-a465142da148.png" height=80/>
+  <img alt="Get it on Google Play" src="https://user-images.githubusercontent.com/125717930/230804673-17c99e7d-6a21-4a64-8b9e-a465142da148.png" height=80/>
 </a>
 
 ## Performance Video
-You can visit our YouTube video [here](https://www.youtube.com/watch?v=s3G3MzrdDXI) to see how well our demo app works.</br></br>
-[![ID Card Recognition iOS](https://img.youtube.com/vi/s3G3MzrdDXI/0.jpg)](https://www.youtube.com/watch?v=s3G3MzrdDXI)
+
+Watch the [demo video on YouTube](https://www.youtube.com/watch?v=s3G3MzrdDXI) to see it in action.
+
+[![Android ID card recognition demo video](https://img.youtube.com/vi/s3G3MzrdDXI/0.jpg)](https://www.youtube.com/watch?v=s3G3MzrdDXI)
 
 ## Screenshots
 
 <p float="left">
-  <img src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/a3bcd830-7db3-4904-ad7c-0070b0a76faf" width=240/>
-  <img src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/9a753652-25b4-41ae-a1d5-b2e96c59aea8" width=240/>
-  <img src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/8ed4c26b-8306-43ca-9f32-094108bdca9e" width=240/>
+  <img alt="Android ID card recognition screenshot 1" src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/a3bcd830-7db3-4904-ad7c-0070b0a76faf" width=240/>
+  <img alt="Android ID card recognition screenshot 2" src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/9a753652-25b4-41ae-a1d5-b2e96c59aea8" width=240/>
+  <img alt="Android ID card recognition screenshot 3" src="https://github.com/kby-ai/IDCardRecognition-Android/assets/125717930/8ed4c26b-8306-43ca-9f32-094108bdca9e" width=240/>
 </p>
 
-### ◾ID Card Recognition SDK Main Functionalities
+### ID Card Recognition SDK Features
 
-  | Surpported ID Type      | Functionalities | Release Type |
+  | Supported ID Type      | Functionalities | Release Type |
   |------------------|------------------|------------------|
-  | ID Card        | Extracting Information(OCR)    | Android(`Kotlin & Java`) |
-  | Passport        | Scanning Barcode    | iOS(`Swift & Objectiv-C`) |
-  | Driver License        | Parsing MRZ    | Flutter(`Dart`) |
-  |         | Auto Capturing    | Web Front-end(`Javascript`) |
-  |         | Scanning QR code        | Server-Windows(`Python`) |
-  |         | Supporting 200+ Countries' ID Documents        | Server-Linux(`Python`) |
-  |         | Supporting 130+ Languages        |  |
+  | ID Card        | Data Extraction (OCR)    | Android (Kotlin & Java) |
+  | Passport        | Barcode Scanning    | iOS (Swift & Objective-C) |
+  | Driver License        | MRZ Parsing    | Flutter (Dart) |
+  |         | Auto-Capture    | Web Front-end (JavaScript) |
+  |         | QR Code Scanning        | Server-Windows (Python) |
+  |         | ID Documents from 200+ Countries        | Server-Linux (Python) |
+  |         | 130+ Languages        |  |
   |         | ID Document Detection        |  |
 
-### ◾ID Card Recognition Product List
+### ID Card Recognition Repositories
+
   | No.      | Repository | Release Type |
   |------------------|------------------|------------------|
   | ➡️        | <b>[ID Card Recognition - Android](https://github.com/kby-ai/IDCardRecognition-Android)</b>    | <b>Android</b> |
@@ -69,50 +73,59 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=s3G3MzrdD
 
 ## SDK License
 
-- The code line below shows how to update SDK with the `license key`: https://github.com/kby-ai/IDCardRecognition-Android/blob/1db9754a66b0211715ab458a23d3a2dd93f9303d/app/src/main/java/com/kbyai/idcardrecognition/MainActivity.kt#L22-L31
-- To request `license key`, please contact us:</br>
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
+This code shows how to activate the SDK with your license key:
 
-## How To Run
-### 1. Placing Library File
-   Download the `SDK library` file for `Android`(`idsdk.aar`) from [here](https://drive.google.com/file/d/1N7kmly52KGQnry5Um3xR8a5JCJlGcGD-/view?usp=sharing) and put it on the suitable `SDK` folder(folder `libidsdk`).</br> 
-### 3. Running the App
-  Try to build this repo on `Android Studio` by linking real `Android` phone, not `simulator`. Once it works fine, you are ready to integrate our `SDK` to your project.</br>
+https://github.com/kby-ai/IDCardRecognition-Android/blob/1db9754a66b0211715ab458a23d3a2dd93f9303d/app/src/main/java/com/kbyai/idcardrecognition/MainActivity.kt#L22-L31
+
+To request a license, contact the KBY-AI team:
+
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+
+## How to Run
+
+### 1. Add the SDK Library
+
+   Download the [Android SDK library (`idsdk.aar`)](https://drive.google.com/file/d/1N7kmly52KGQnry5Um3xR8a5JCJlGcGD-/view?usp=sharing) and place it in the `libidsdk` folder. 
+
+### 2. Run the App
+
+  Build and run this project in Android Studio on a physical Android device, not an emulator. Once it works, you are ready to integrate the SDK into your own project.
 
 ## About SDK
 
-### 1. Set up
-1. Download our SDK library file(`idsdk.aar`) from [here](https://drive.google.com/file/d/1N7kmly52KGQnry5Um3xR8a5JCJlGcGD-/view?usp=sharing) and paste it to SDK folder(folder `libidsdk`).</br> Try to build this repo to make sure that SDK works fine by linking real `Android` phone, not `simulator`. Once it works fine, you are ready to integrate our SDK to your project.</br>
-And then copy the SDK(folder `libidsdk`) to the `root` folder in your project.
+### 1. Setup
 
-2. Add SDK to the project in `settings.gradle`.
+1. Download the [Android SDK library (`idsdk.aar`)](https://drive.google.com/file/d/1N7kmly52KGQnry5Um3xR8a5JCJlGcGD-/view?usp=sharing) and place it in the `libidsdk` folder. Build and run this project in Android Studio on a physical Android device, not an emulator. Once it works, you are ready to integrate the SDK into your own project.
+Then copy the `libidsdk` folder to the root of your project.
+
+2. Add the SDK to your project in `settings.gradle`.
 ```bash
 include ':libidsdk'
 ```
 
-3. Add dependency to your `build.gradle`.
+3. Add the dependency to your `build.gradle` file.
 ```bash
 implementation project(path: ':libidsdk')
 ```
 
 ### 2. Initializing the SDK
 
-- Step One
+**Step 1**
 
-To begin, you need to activate the SDK using the `license key` that you have received.
+Activate the SDK with the license key you received.
 ```kotlin
 IDSDK.setActivation("...")
 ```
 
-If activation is successful, SDK would return `SDK_SUCCESS`. Otherwise, it would return an error message.
+Returns `SDK_SUCCESS` if activation succeeds, or an error code otherwise.
 
-- Step Two
+**Step 2**
 
-Once activation is successful, you can call initialization function supported by our SDK.
+After activation, initialize the SDK.
 ```kotlin
 IDSDK.init(getAssets());
 ```
-If initialization is successful, SDK would return `SDK_SUCCESS`. Otherwise, it would return an error message.
+Returns `SDK_SUCCESS` if initialization succeeds, or an error code otherwise.
