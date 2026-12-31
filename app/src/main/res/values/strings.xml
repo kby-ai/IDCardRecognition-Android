@@ -11,4 +11,10 @@
     <string name="mrz">MRZ</string>
     <string name="documentName">Document Name</string>
     <string name="issuingStateCode">Issuing State Code</string>
+    <string name="sdk_invalid_license">Invalid license!</string>
+    <string name="sdk_invalid_app_id">Invalid application ID!</string>
+    <string name="sdk_license_expired">License expired!</string>
+    <string name="sdk_not_activated">SDK not activated!</string>
+    <string name="sdk_init_error">SDK initialization failed!</string>
+    <string name="sdk_not_ready">SDK is not ready. Check the license and try again.</string>
 </resources>
